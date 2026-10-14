@@ -1,0 +1,110 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jason Chung": {},
+    "Kristin Sellers": {
+      "orcid": "0000-0002-0517-2296",
+      "affiliations": [
+        {
+          "name": "University of California, San Francisco",
+          "identifier": "https://ror.org/043mz5j54",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Matthew Leonard": {},
+    "Laura Gwilliams": {},
+    "Duo Xu": {},
+    "Maximilian Dougherty": {},
+    "Viktor Kharazia": {},
+    "Sean Metzger": {},
+    "Marleen Welkenhuysen": {
+      "orcid": "0000-0001-6729-9391",
+      "affiliations": [
+        {
+          "name": "Imec",
+          "identifier": "https://ror.org/02kcbn207",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Barundeb Dutta": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7272/Q6ST7N3B",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuron.2022.05.007",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2021.12.29.474489",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000511",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000511",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Howard Hughes Medical Institute"
+    }
+  ],
+  "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "264 GB (43 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".meta",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw high-density single-unit and local field potential recordings from human cortex acquired with Neuropixels 1.0 NHP-short probes inserted intraoperatively in tissue slated for resection at UCSF. The BIDS-iEEG conversion provides simultaneous action potential (AP, ~30 kHz) and low-frequency (LF, ~2.5 kHz) streams from 384 contacts per probe, across multiple participants and blocks. Recordings begin before probe insertion, so spike sorting should be done only after the insertion artifact has ended.",
+  "methods_description": "Recordings were acquired with SpikeGLX from Neuropixels 1.0 NHP-short probes (AP gain 500, LF gain 250) using a long-column map over 7.67 mm. Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy. The AP stream had a 300 Hz onboard high-pass filter (~30 kHz sampling), and the LF stream covered 0.5-500 Hz (~2.5 kHz sampling).",
+  "keywords": [
+    {
+      "term": "Neuropixels"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "single-unit recording"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "human cortex"
+    },
+    {
+      "term": "Action Potentials",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000200"
+    }
+  ],
+  "source_hash": "67415d7f77d68de7bc86606ad5f53eca01adc0c12630e53a877f01c69e05ecc4"
+}
