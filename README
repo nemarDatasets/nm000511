@@ -1,0 +1,37 @@
+# High-density single-unit human cortical recordings using the Neuropixels probe
+
+BIDS-iEEG conversion of the Dryad dataset doi:10.7272/Q6ST7N3B (CC0-1.0; Chung, Sellers et al., Neuron 2022, doi:10.1016/j.neuron.2022.05.007). Raw broadband (AP) and LFP (LF) data from Neuropixels 1.0 NHP-short probes inserted intraoperatively into human cortex destined for resection (UCSF).
+
+From the Dryad record: Each participant received an identifier (NP##); multiple blocks per participant are B## (here run-##). Recordings were started prior to probe insertion, to allow for visualization during insertion - thus spike sorting should not be conducted on the full duration of these raw recordings but rather following termination of insertion artifact. AP gain 500, LF gain 250; ground and reference needle electrodes in the scalp adjacent to the craniotomy; 'long column' map over 7.67 mm.
+
+## Conversion
+
+- Each SpikeGLX imec `.bin` (int16, 385 interleaved channels: 384 contacts + the SY0 sync word) is the `_ieeg.eeg` file unchanged (BrainVision MULTIPLEXED INT_16); the `.vhdr` gives the per-channel resolution imAiRangeMax/imMaxInt/gain in uV.
+- `acq-lf`: LF band, 0.5-500 Hz, ~2.5 kHz; `acq-ap`: AP band, 300 Hz onboard high-pass, ~30 kHz. NP12 has only an AP file (`NP12_g0_tcat`, run-01).
+- Exact sampling rates are the calibrated `imSampRate` values from each .meta (non-integer).
+- Channel names C000-C383 = saved channel index; `channels.tsv` description gives the probe electrode and bank from ~imroTbl. Electrode positions are probe-local (space-NPprobe), not anatomical.
+- The original `.meta` files are in `sourcedata/spikeglx_meta/` with the day of `fileCreateTime` set to 01; `scans.tsv` acq_time likewise.
+- Participant demographics and recording sites are in the paper; they are not repeated here.
+
+## Original README (Dryad)
+
+Binary raw data files for Neuropixels recordings, as acquired using SpikeGLX.
+
+Each recording includes the following 4 files:
+- *ap.bin
+- *ap.meta
+- *lf.bin
+- *lf.meta
+
+
+The Neuropixels probe simultaneously records two data streams from each channel – the LF (low frequency) 
+and AP (action potential) data streams. The LF recordings have signal bandwidth from 0.5Hz to 500Hz and 
+are recorded at 2.5kHz. We configured our recordings such that the AP data stream has signal bandwidth 
+from 300Hz to 10kHz, via applying an onboard high-pass 300Hz filter. AP data streams were recorded at 30kHz. 
+LF data streams are typically used to analyze LFP, while the AP data stream is used to analyze single-unit 
+and multi-unit spiking activity.
+
+SpikeGLX provides helper functions for reading raw .bin and .meta Neuropixels files into Matlab and Python. 
+See https://billkarsh.github.io/SpikeGLX/#post-processing-tools for download (SpikeGLX_Datafile_Tools). 
+For example, the Matlab function DemoReadSGLXData reads one channel of data and plots it; this function 
+can be modified to save one or more channels of data to the workspace.

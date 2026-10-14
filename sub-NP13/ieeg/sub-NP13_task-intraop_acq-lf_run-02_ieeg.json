@@ -1,0 +1,28 @@
+{
+ "TaskName": "intraop",
+ "TaskDescription": "Intraoperative Neuropixels recording in cortex destined for resection (Dryad methods). Recordings were started before probe insertion, so the beginning of each file contains the insertion; in some sessions auditory stimuli were presented (Dryad methods). LF band (0.5-500 Hz, 2.5 kHz).",
+ "InstitutionName": "University of California, San Francisco",
+ "Manufacturer": "IMEC",
+ "ManufacturersModelName": "Neuropixels 1.0 NHP-short (NP1010)",
+ "SoftwareVersions": "SpikeGLX appVersion=20201024",
+ "SamplingFrequency": 2500.0367549668877,
+ "PowerLineFrequency": 60,
+ "SoftwareFilters": "n/a",
+ "HardwareFilters": {
+  "Neuropixels 1.0 LF band": {
+   "HighpassFilter": 0.5,
+   "LowpassFilter": 500
+  }
+ },
+ "iEEGReference": "external reference: needle electrode in the scalp adjacent to the craniotomy (Dryad methods; ~imroTbl refid 0)",
+ "iEEGGround": "needle electrode in the scalp adjacent to the craniotomy (Dryad methods)",
+ "iEEGPlacementScheme": "single Neuropixels shank inserted ~perpendicular into the crown of a surface gyrus, 6-8 mm depth; 'long column' map, 7.67 mm span (Dryad methods)",
+ "ElectrodeManufacturer": "IMEC",
+ "ElectrodeManufacturersModelName": "Neuropixels 1.0 NHP-short (NP1010)",
+ "SEEGChannelCount": 384,
+ "TRIGChannelCount": 1,
+ "ECOGChannelCount": 0,
+ "EEGChannelCount": 0,
+ "RecordingDuration": 1513.5253481703778,
+ "RecordingType": "continuous"
+}

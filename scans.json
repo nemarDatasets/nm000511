@@ -1,0 +1,8 @@
+{
+ "acq_time": {
+  "Description": "SpikeGLX fileCreateTime with the day of month set to 01 (privacy)"
+ },
+ "source_file": {
+  "Description": "SpikeGLX file stem in the Dryad release"
+ }
+}

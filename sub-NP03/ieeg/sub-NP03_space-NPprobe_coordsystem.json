@@ -1,0 +1,5 @@
+{
+ "iEEGCoordinateSystem": "Other",
+ "iEEGCoordinateUnits": "mm",
+ "iEEGCoordinateSystemDescription": "Probe-local Neuropixels 1.0 coordinates in mm: x across the shank, z along the shank from the tip-most contact row, y = 0. Computed from the SpikeGLX ~imroTbl (electrode = channel + 384*bank) with the Neuropixels 1.0 site layout (x = 43/11/59/27 um for electrode mod 4, 20 um row pitch). Not registered to anatomy; insertion sites are described in Chung, Sellers et al. 2022."
+}

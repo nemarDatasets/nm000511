@@ -1,0 +1,5 @@
+filename	acq_time	source_file
+ieeg/sub-NP14_task-intraop_acq-ap_run-02_ieeg.vhdr	2021-07-01T10:06:58	NP14_B2_g0_t0.imec0.ap
+ieeg/sub-NP14_task-intraop_acq-ap_run-03_ieeg.vhdr	2021-07-01T10:26:58	NP14_B3_g0_t0.imec0.ap
+ieeg/sub-NP14_task-intraop_acq-lf_run-02_ieeg.vhdr	2021-07-01T10:06:58	NP14_B2_g0_t0.imec0.lf
+ieeg/sub-NP14_task-intraop_acq-lf_run-03_ieeg.vhdr	2021-07-01T10:26:58	NP14_B3_g0_t0.imec0.lf
