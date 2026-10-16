@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Chung-2022-high-10.1016/j.neuron.2022.05.007",
+  "description": "Intraoperative Neuropixels 1.0 NHP-short recordings from human cortex slated for resection at UCSF, providing raw broadband action-potential (AP) and local field potential (LF) streams. The data support high-density single-unit and LFP analysis in the human cortex. This is a BIDS-iEEG conversion of the original Dryad deposit, with SpikeGLX binary files preserved unchanged and metadata converted to BrainVision headers.",
+  "methods_description": "Neuropixels probes were inserted intraoperatively into human cortex, with scalp needle electrodes adjacent to the craniotomy serving as ground and reference. Data were acquired with SpikeGLX over a 'long column' map spanning 7.67 mm. The LF band covers 0.5-500 Hz at about 2.5 kHz (gain 250). The AP band uses a 300 Hz onboard high-pass filter at about 30 kHz (gain 500). Recordings began before probe insertion, so spike sorting should be done only after the insertion artifact ends.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Jason Chung": {},
     "Kristin Sellers": {
@@ -31,6 +36,28 @@
     },
     "Barundeb Dutta": {}
   },
+  "keywords": [
+    {
+      "term": "Neuropixels"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "single-unit recording"
+    },
+    {
+      "term": "local field potentials"
+    },
+    {
+      "term": "human cortex"
+    },
+    {
+      "term": "Action Potentials",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000200"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7272/Q6ST7N3B",
@@ -63,14 +90,11 @@
       "funder_name": "Howard Hughes Medical Institute"
     }
   ],
-  "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "264 GB (43 files)"
   ],
@@ -82,29 +106,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Raw high-density single-unit and local field potential recordings from human cortex acquired with Neuropixels 1.0 NHP-short probes inserted intraoperatively in tissue slated for resection at UCSF. The BIDS-iEEG conversion provides simultaneous action potential (AP, ~30 kHz) and low-frequency (LF, ~2.5 kHz) streams from 384 contacts per probe, across multiple participants and blocks. Recordings begin before probe insertion, so spike sorting should be done only after the insertion artifact has ended.",
-  "methods_description": "Recordings were acquired with SpikeGLX from Neuropixels 1.0 NHP-short probes (AP gain 500, LF gain 250) using a long-column map over 7.67 mm. Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy. The AP stream had a 300 Hz onboard high-pass filter (~30 kHz sampling), and the LF stream covered 0.5-500 Hz (~2.5 kHz sampling).",
-  "keywords": [
-    {
-      "term": "Neuropixels"
-    },
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "single-unit recording"
-    },
-    {
-      "term": "local field potential"
-    },
-    {
-      "term": "human cortex"
-    },
-    {
-      "term": "Action Potentials",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000200"
-    }
-  ],
-  "source_hash": "67415d7f77d68de7bc86606ad5f53eca01adc0c12630e53a877f01c69e05ecc4"
+  "source_hash": "9488d620d8f179534b810f40375a479fc5705d33e39c53debea1466f8fc15170"
 }
