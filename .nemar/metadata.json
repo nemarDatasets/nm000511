@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
-  "description": "Raw Neuropixels 1.0 recordings of single-unit and local field potential activity from human cortex, acquired intraoperatively in tissue destined for resection at UCSF. Each recording provides a broadband action-potential (AP, ~30 kHz) stream and a low-frequency (LF, ~2.5 kHz) stream from 384 contacts. This is a BIDS-iEEG conversion of the original Dryad deposit.",
-  "methods_description": "Neuropixels 1.0 NHP-short probes were inserted intraoperatively into human cortex and recorded with SpikeGLX. The AP stream was high-pass filtered at 300 Hz onboard with gain 500, and the LF stream covered 0.5-500 Hz with gain 250. Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy, and a 'long column' map spanned 7.67 mm. Recordings began before probe insertion, so spike sorting should be applied only after the insertion artifact.",
+  "description": "Intraoperative Neuropixels 1.0 NHP-short probe recordings from human cortex scheduled for resection at UCSF, providing high-density single-unit and local field potential data. The dataset contains raw broadband action-potential (AP, ~30 kHz) and low-frequency (LF, ~2.5 kHz) streams acquired with SpikeGLX and converted to BIDS-iEEG. Recordings begin before probe insertion, so spike sorting should be restricted to periods after insertion artifact has ended.",
+  "methods_description": "Neuropixels 1.0 NHP-short probes were inserted intraoperatively into human cortex destined for resection, using a long-column map spanning 7.67 mm. Data were recorded with SpikeGLX at AP gain 500 and LF gain 250. The AP stream had a 300 Hz onboard high-pass filter and was sampled at ~30 kHz, while the LF stream covered 0.5-500 Hz at ~2.5 kHz. Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,6 +51,9 @@
     },
     {
       "term": "human cortex"
+    },
+    {
+      "term": "intraoperative recording"
     },
     {
       "term": "Action Potentials",
@@ -101,10 +104,13 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".meta",
+    ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "d957dd7dd40258fb9f55daad865cd649e880fc517d5f0edea6911af39b77c423"
+  "source_hash": "96091f3624c1c45c2d2613fd8b6eb83d1133243bc52747ce6dc2df342b2d245e"
 }
