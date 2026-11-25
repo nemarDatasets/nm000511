@@ -35,3 +35,7 @@ SpikeGLX provides helper functions for reading raw .bin and .meta Neuropixels fi
 See https://billkarsh.github.io/SpikeGLX/#post-processing-tools for download (SpikeGLX_Datafile_Tools). 
 For example, the Matlab function DemoReadSGLXData reads one channel of data and plots it; this function 
 can be modified to save one or more channels of data to the workspace.
+
+## Ethics
+
+The experimental protocol was approved by the University of California, San Francisco (UCSF) Institutional Review Board, and all participants provided written informed consent (verified verbatim in Chung et al., 2022, *Neuron* `doi:10.1016/j.neuron.2022.05.007`, STAR Methods: Experimental model and subject details).

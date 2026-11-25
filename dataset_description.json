@@ -1,40 +1,44 @@
 {
- "Name": "High-density single-unit human cortical recordings using the Neuropixels probe (Chung-2022-high-10.1016/j.neuron.2022.05.007)",
- "BIDSVersion": "1.10.0",
- "DatasetType": "raw",
- "License": "CC0-1.0",
- "Authors": [
-  "Jason Chung",
-  "Kristin Sellers",
-  "Matthew Leonard",
-  "Laura Gwilliams",
-  "Duo Xu",
-  "Maximilian Dougherty",
-  "Viktor Kharazia",
-  "Sean Metzger",
-  "Marleen Welkenhuysen",
-  "Barundeb Dutta"
- ],
- "Funding": [
-  "Howard Hughes Medical Institute"
- ],
- "ReferencesAndLinks": [
-  "https://doi.org/10.1016/j.neuron.2022.05.007",
-  "https://doi.org/10.1101/2021.12.29.474489",
-  "https://doi.org/10.7272/Q6ST7N3B"
- ],
- "SourceDatasets": [
-  {
-   "DOI": "doi:10.7272/Q6ST7N3B",
-   "URL": "https://datadryad.org/dataset/doi:10.7272/Q6ST7N3B",
-   "Version": "5"
-  }
- ],
- "HowToAcknowledge": "Cite Chung JE, Sellers KK, et al. (2022) High-density single-unit human cortical recordings using the Neuropixels probe. Neuron. doi:10.1016/j.neuron.2022.05.007, and the Dryad dataset doi:10.7272/Q6ST7N3B.",
- "GeneratedBy": [
-  {
-   "Name": "g10_np7_convert.py",
-   "Description": "SpikeGLX .bin hardlinked unchanged as BrainVision INT_16 data; headers generated from the .meta files"
-  }
- ]
+  "Name": "High-density single-unit human cortical recordings using the Neuropixels probe",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Jason Chung",
+    "Kristin Sellers",
+    "Matthew Leonard",
+    "Laura Gwilliams",
+    "Duo Xu",
+    "Maximilian Dougherty",
+    "Viktor Kharazia",
+    "Sean Metzger",
+    "Marleen Welkenhuysen",
+    "Barundeb Dutta"
+  ],
+  "Funding": [
+    "Howard Hughes Medical Institute"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuron.2022.05.007",
+    "https://doi.org/10.1101/2021.12.29.474489",
+    "https://doi.org/10.7272/Q6ST7N3B"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.7272/Q6ST7N3B",
+      "URL": "https://datadryad.org/dataset/doi:10.7272/Q6ST7N3B",
+      "Version": "5"
+    }
+  ],
+  "HowToAcknowledge": "Cite Chung JE, Sellers KK, et al. (2022) High-density single-unit human cortical recordings using the Neuropixels probe. Neuron. doi:10.1016/j.neuron.2022.05.007, and the Dryad dataset doi:10.7272/Q6ST7N3B.",
+  "GeneratedBy": [
+    {
+      "Name": "g10_np7_convert.py",
+      "Description": "SpikeGLX .bin hardlinked unchanged as BrainVision INT_16 data; headers generated from the .meta files"
+    }
+  ],
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "University of California, San Francisco (UCSF) Institutional Review Board; written informed consent from all participants (Chung et al. 2022, Neuron 110:1915-1929, doi:10.1016/j.neuron.2022.05.007)."
+  ]
 }

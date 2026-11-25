@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "High-density single-unit human cortical recordings using the Neuropixels probe (Chung-2022-high-10.1016/j.neuron.2022.05.007)",
+  "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
   "description": "Raw Neuropixels 1.0 recordings of single-unit and local field potential activity from human cortex, acquired intraoperatively in tissue destined for resection at UCSF. Each recording provides a broadband action-potential (AP, ~30 kHz) stream and a low-frequency (LF, ~2.5 kHz) stream from 384 contacts. This is a BIDS-iEEG conversion of the original Dryad deposit.",
   "methods_description": "Neuropixels 1.0 NHP-short probes were inserted intraoperatively into human cortex and recorded with SpikeGLX. The AP stream was high-pass filtered at 300 Hz onboard with gain 500, and the LF stream covered 0.5-500 Hz with gain 250. Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy, and a 'long column' map spanned 7.67 mm. Recordings began before probe insertion, so spike sorting should be applied only after the insertion artifact.",
   "license": "CC0-1.0",
