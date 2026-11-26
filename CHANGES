@@ -1,2 +1,5 @@
+1.0.2 2026-11-26
+  - De-identified acq_time timestamps in 8 *_scans.tsv files: 21 acq_time values coarsened to year-month (day of month 01, time of day set to 00:00:00); previously the clock time of each recording was kept. scans.json acq_time description and README updated. Signal data unchanged.
+
 1.0.1 2026-11-25
   - Add verified UCSF IRB ethics approval from Chung et al. (2022, Neuron doi:10.1016/j.neuron.2022.05.007) and remove trailing citation slug from dataset Name.

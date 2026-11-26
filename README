@@ -10,7 +10,7 @@ From the Dryad record: Each participant received an identifier (NP##); multiple 
 - `acq-lf`: LF band, 0.5-500 Hz, ~2.5 kHz; `acq-ap`: AP band, 300 Hz onboard high-pass, ~30 kHz. NP12 has only an AP file (`NP12_g0_tcat`, run-01).
 - Exact sampling rates are the calibrated `imSampRate` values from each .meta (non-integer).
 - Channel names C000-C383 = saved channel index; `channels.tsv` description gives the probe electrode and bank from ~imroTbl. Electrode positions are probe-local (space-NPprobe), not anatomical.
-- The original `.meta` files are in `sourcedata/spikeglx_meta/` with the day of `fileCreateTime` set to 01; `scans.tsv` acq_time likewise.
+- The original `.meta` files are in `sourcedata/spikeglx_meta/` with the day of `fileCreateTime` set to 01; `scans.tsv` acq_time likewise, with the time of day also set to 00:00:00.
 - Participant demographics and recording sites are in the paper; they are not repeated here.
 
 ## Original README (Dryad)
