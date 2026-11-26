@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
-  "description": "Intraoperative Neuropixels 1.0 NHP-short probe recordings from human cortex scheduled for resection at UCSF, providing high-density single-unit and local field potential data. The dataset contains raw broadband action-potential (AP, ~30 kHz) and low-frequency (LF, ~2.5 kHz) streams acquired with SpikeGLX and converted to BIDS-iEEG. Recordings begin before probe insertion, so spike sorting should be restricted to periods after insertion artifact has ended.",
-  "methods_description": "Neuropixels 1.0 NHP-short probes were inserted intraoperatively into human cortex destined for resection, using a long-column map spanning 7.67 mm. Data were recorded with SpikeGLX at AP gain 500 and LF gain 250. The AP stream had a 300 Hz onboard high-pass filter and was sampled at ~30 kHz, while the LF stream covered 0.5-500 Hz at ~2.5 kHz. Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy.",
+  "description": "Intraoperative Neuropixels 1.0 NHP-short probe recordings from human cortex slated for resection at UCSF, converted to BIDS-iEEG from the original Dryad deposit. The dataset provides raw broadband action-potential (AP, ~30 kHz, 300 Hz high-pass) and local field potential (LF, 0.5-500 Hz, ~2.5 kHz) streams from 384 channels per recording. It supports analysis of high-density single-unit and multi-unit spiking and LFP activity in the human cortex.",
+  "methods_description": "Recordings were acquired with SpikeGLX using Neuropixels 1.0 NHP-short probes inserted intraoperatively into human cortex. AP gain was 500 and LF gain 250, with ground and reference needle electrodes in the scalp adjacent to the craniotomy. A long-column map spanning 7.67 mm was used. Recordings began before probe insertion, so spike sorting should be done only after the insertion artifact. SpikeGLX .bin files were converted to BrainVision-format iEEG-BIDS without altering the data.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -112,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "96091f3624c1c45c2d2613fd8b6eb83d1133243bc52747ce6dc2df342b2d245e"
+  "source_hash": "bc8cfe75121fa0735346581b9bdec78afe461c9cad1ca8449c0531c01350edb8"
 }
