@@ -39,3 +39,16 @@ can be modified to save one or more channels of data to the workspace.
 ## Ethics
 
 The experimental protocol was approved by the University of California, San Francisco (UCSF) Institutional Review Board, and all participants provided written informed consent (verified verbatim in Chung et al., 2022, *Neuron* `doi:10.1016/j.neuron.2022.05.007`, STAR Methods: Experimental model and subject details).
+
+## Citation and contact
+
+Jason Chung, Kristin Sellers, Matthew Leonard, Laura Gwilliams, Duo Xu, Maximilian Dougherty, Viktor Kharazia, Sean Metzger, Marleen Welkenhuysen, Barundeb Dutta. "High-density single-unit human cortical recordings using the Neuropixels probe". https://datadryad.org/dataset/doi:10.7272/Q6ST7N3B. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: University of California, San Francisco (UCSF) Institutional Review Board; written informed consent from all participants (Chung et al. 2022, Neuron 110:1915-1929, doi:10.1016/j.neuron.2022.05.007)..
+
+## At a glance
+
+- 8 participant(s); task(s): intraop (conversion is signal-identical; details in Conversion below).
