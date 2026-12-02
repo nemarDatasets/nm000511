@@ -46,9 +46,9 @@ Jason Chung, Kristin Sellers, Matthew Leonard, Laura Gwilliams, Duo Xu, Maximili
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: University of California, San Francisco (UCSF) Institutional Review Board; written informed consent from all participants (Chung et al. 2022, Neuron 110:1915-1929, doi:10.1016/j.neuron.2022.05.007)..
 
 ## At a glance
 
-- 8 participant(s); task(s): intraop (conversion is signal-identical; details in Conversion below).
+- 8 participant(s); task(s): intraop (conversion is signal-identical; details in Conversion above).
