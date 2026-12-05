@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
-  "description": "Intraoperative high-density recordings of single-unit and local field potential activity from human cortex using Neuropixels 1.0 NHP-short probes inserted into tissue destined for resection at UCSF. This is a BIDS-iEEG conversion of the Dryad release, with raw broadband action-potential (AP) and low-frequency (LF) streams from 8 participants. The data support analysis of human cortical spiking and LFP at high spatial density.",
-  "methods_description": "Neuropixels 1.0 NHP-short probes were inserted intraoperatively into human cortex and acquired with SpikeGLX. The LF stream covers 0.5-500 Hz at about 2.5 kHz (gain 250). The AP stream uses a 300 Hz onboard high-pass filter and is sampled at about 30 kHz (gain 500). Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy, and a long-column map spanned 7.67 mm. Recordings began before probe insertion.",
+  "description": "Raw intraoperative Neuropixels 1.0 recordings of high-density single-unit and local field potential activity from human cortex slated for resection. The dataset includes 8 participants and 21 iEEG recordings acquired at UCSF. Simultaneous AP (300 Hz–10 kHz, 30 kHz sampling) and LF (0.5–500 Hz, 2.5 kHz sampling) streams are provided. It is a BIDS-iEEG conversion of the original Dryad deposit.",
+  "methods_description": "Neuropixels 1.0 NHP-short probes were inserted intraoperatively into human cortex and recorded with SpikeGLX. AP gain was 500 and LF gain 250. The AP stream had an onboard 300 Hz high-pass filter and was sampled at about 30 kHz. The LF stream covered 0.5-500 Hz at about 2.5 kHz. Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy, and a long-column map spanned 7.67 mm. Recordings began before probe insertion.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -107,5 +107,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "dd2836caa4e619bd0f769f17a97e0ec0a6277c6dbb59a3a05a864ab3a12ccfa2"
+  "source_hash": "a1253d00e73583a8539799aff18a5b82deb212f3348d2ad1aa4f3d7ecb609c60"
 }
