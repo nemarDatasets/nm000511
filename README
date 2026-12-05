@@ -1,5 +1,8 @@
 # High-density single-unit human cortical recordings using the Neuropixels probe
 
+## What this dataset is
+
+BIDS (raw) iEEG dataset: High-density single-unit human cortical recordings using the Neuropixels probe. This deposit contains 8 participant(s); 21 iEEG recording(s); task(s): intraop. Source record: https://datadryad.org/dataset/doi:10.7272/Q6ST7N3B.
 BIDS-iEEG conversion of the Dryad dataset doi:10.7272/Q6ST7N3B (CC0-1.0; Chung, Sellers et al., Neuron 2022, doi:10.1016/j.neuron.2022.05.007). Raw broadband (AP) and LFP (LF) data from Neuropixels 1.0 NHP-short probes inserted intraoperatively into human cortex destined for resection (UCSF).
 
 From the Dryad record: Each participant received an identifier (NP##); multiple blocks per participant are B## (here run-##). Recordings were started prior to probe insertion, to allow for visualization during insertion - thus spike sorting should not be conducted on the full duration of these raw recordings but rather following termination of insertion artifact. AP gain 500, LF gain 250; ground and reference needle electrodes in the scalp adjacent to the craniotomy; 'long column' map over 7.67 mm.

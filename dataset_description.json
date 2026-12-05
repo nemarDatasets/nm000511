@@ -37,7 +37,7 @@
       "Description": "SpikeGLX .bin hardlinked unchanged as BrainVision INT_16 data; headers generated from the .meta files"
     }
   ],
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "EthicsApprovals": [
     "University of California, San Francisco (UCSF) Institutional Review Board; written informed consent from all participants (Chung et al. 2022, Neuron 110:1915-1929, doi:10.1016/j.neuron.2022.05.007)."
   ]
