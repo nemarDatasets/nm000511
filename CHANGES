@@ -1,3 +1,6 @@
+1.0.6 2026-12-15
+  - Update metadata date.
+
 1.0.5 2026-12-05
   - coarsened acquisition dates to the year in headers (8 x scans.tsv acq_time); signal bytes untouched, every change re-read.
   - generated factual overview section from dataset metadata.
