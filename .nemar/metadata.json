@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
-  "description": "Raw intraoperative Neuropixels 1.0 recordings of high-density single-unit and local field potential activity from human cortex slated for resection. The dataset includes 8 participants and 21 iEEG recordings acquired at UCSF. Simultaneous AP (300 Hz–10 kHz, 30 kHz sampling) and LF (0.5–500 Hz, 2.5 kHz sampling) streams are provided. It is a BIDS-iEEG conversion of the original Dryad deposit.",
-  "methods_description": "Neuropixels 1.0 NHP-short probes were inserted intraoperatively into human cortex and recorded with SpikeGLX. AP gain was 500 and LF gain 250. The AP stream had an onboard 300 Hz high-pass filter and was sampled at about 30 kHz. The LF stream covered 0.5-500 Hz at about 2.5 kHz. Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy, and a long-column map spanned 7.67 mm. Recordings began before probe insertion.",
+  "description": "Intraoperative Neuropixels 1.0 recordings of single-unit and local field potential activity from human cortex scheduled for resection, collected at UCSF from 8 participants across 21 recordings. The dataset provides raw broadband action-potential (AP, ~30 kHz) and low-frequency (LF, ~2.5 kHz) streams acquired with SpikeGLX. It is a BIDS-iEEG conversion of the original Dryad deposit and supports high-density spike sorting and LFP analyses in the human brain.",
+  "methods_description": "Neuropixels 1.0 NHP-short probes were inserted intraoperatively into human cortex destined for resection. Data were recorded with SpikeGLX using AP gain 500 and LF gain 250. The AP band was high-pass filtered at 300 Hz onboard and sampled at ~30 kHz, and the LF band covered 0.5-500 Hz at ~2.5 kHz. Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy, and the long-column map spanned 7.67 mm. Recordings began before probe insertion to allow visualization during insertion.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -107,5 +107,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a1253d00e73583a8539799aff18a5b82deb212f3348d2ad1aa4f3d7ecb609c60"
+  "source_hash": "688e0fa246593437f895409157751a5025274f12a4e9de2f672cdb302b3a1f97"
 }
