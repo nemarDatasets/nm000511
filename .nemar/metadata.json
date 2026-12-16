@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
-  "description": "Intraoperative Neuropixels 1.0 NHP-short probe recordings from human cortex slated for resection at UCSF, providing high-density single-unit and local field potential data. The BIDS-iEEG conversion includes 8 participants and 21 recordings. Each recording has a broadband action potential stream (~30 kHz, 300 Hz high-pass) and a low-frequency stream (0.5-500 Hz, ~2.5 kHz). It is a signal-identical conversion of the Dryad release accompanying Chung et al., Neuron 2022.",
-  "methods_description": "Neuropixels 1.0 NHP-short probes were inserted intraoperatively into human cortex before resection, and data were acquired with SpikeGLX. Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy. AP gain was 500 and LF gain 250, using a 'long column' map spanning 7.67 mm. Recordings began before probe insertion to allow visualization during insertion.",
+  "description": "Raw intraoperative Neuropixels 1.0 recordings acquired from human cortex scheduled for resection, from 8 participants across 21 recordings at UCSF. The dataset provides simultaneous broadband action-potential (AP, ~30 kHz) and local field potential (LF, ~2.5 kHz) streams for analysis of single-unit, multi-unit and LFP activity. It is a BIDS-iEEG conversion of the original Dryad deposit accompanying Chung et al., Neuron 2022.",
+  "methods_description": "Neuropixels 1.0 NHP-short probes were inserted intraoperatively into human cortex destined for resection and recorded with SpikeGLX. The AP stream (300 Hz onboard high-pass, ~30 kHz, gain 500) and LF stream (0.5-500 Hz, ~2.5 kHz, gain 250) were saved from 384 channels using a long-column map over 7.67 mm. Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy. Recordings began before probe insertion. Original binary files were converted to BrainVision-format BIDS iEEG without altering the data.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -47,13 +47,18 @@
       "term": "single-unit recording"
     },
     {
-      "term": "human cortex"
-    },
-    {
       "term": "local field potential"
     },
     {
+      "term": "human cortex"
+    },
+    {
       "term": "intraoperative recording"
+    },
+    {
+      "term": "Action Potentials",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000200"
     }
   ],
   "related_identifiers": [
@@ -98,6 +103,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".meta",
@@ -107,5 +113,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "26dd5149854839e93ab19f2d1ea4b058d6c6923bb2bad5b0e3c2c920ee1838e1"
+  "source_hash": "7c36633ce9c5bbf1f9bf68a7382d0caea3f7fd00bd5ae9a0d4fef623b4d77337"
 }
