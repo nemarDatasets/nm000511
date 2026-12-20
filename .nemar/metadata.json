@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
-  "description": "A BIDS-iEEG conversion of intraoperative Neuropixels 1.0 recordings from human cortex, collected from 8 participants across 21 recordings. Each recording has 384 probe contacts plus a sync channel, captured as action-potential-band (~30 kHz) and local-field-potential-band (~2.5 kHz) data. The dataset supports analysis of high-density single-unit activity in the human neocortex.",
-  "methods_description": "Raw SpikeGLX .bin recordings were represented unchanged as BrainVision multiplexed INT_16 files, with headers generated from the SpikeGLX .meta files. Exact calibrated sampling frequencies were retained in the sidecars. Timestamps and paths in the metadata were anonymized. Recordings were acquired intraoperatively under UCSF IRB approval with written informed consent.",
+  "description": "This dataset contains raw intraoperative Neuropixels 1.0 recordings of single-unit activity from human cortex in 8 participants (21 recordings, 385 channels each). It is a BIDS-iEEG conversion of the Dryad deposit accompanying Chung et al. (2022). Both action-potential band (~30 kHz) and local field potential band (~2.5 kHz) recordings are included.",
+  "methods_description": "Intraoperative recordings were acquired with Neuropixels 1.0 probes (384 contacts plus a sync channel) using SpikeGLX. The SpikeGLX .bin files were converted unchanged to BrainVision multiplexed INT_16 files with generated headers, and the exact calibrated sampling frequency was retained in the sidecars. Timestamps and source paths were scrubbed for privacy.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,7 +53,7 @@
       "term": "intraoperative recording"
     },
     {
-      "term": "Electrophysiology"
+      "term": "local field potentials"
     }
   ],
   "related_identifiers": [
@@ -108,5 +108,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0055d5f8434448b00a40638a11d8c146b5671e788c38d796e06794850d61dd47"
+  "source_hash": "d396d0555cf9ff3abcd41371618ad330a14c82fe3071554b96736d8edb00e613"
 }
