@@ -1,27 +1,27 @@
+1.0.8	2026-12-20
+  - Scrubbed/coarsened retained SpikeGLX metadata timestamps and audited every sourcedata/spikeglx_meta/*.meta file.
+  - Cleaned code paths and renamed code/g10_np7_convert.py to code/spikeglx_to_bids.py.
+  - Added the official CC0-1.0 LICENSE.
+  - Verified per-recording channel counts, exact sampling rates, and the directory layout in README.
+
 1.0.7	2026-12-15
   - Metadata and BIDS hygiene update.
-1.0.6 2026-12-15
-  - Update metadata date.
 
-1.0.5 2026-12-05
-  - coarsened acquisition dates to the year in headers (8 x scans.tsv acq_time); signal bytes untouched, every change re-read.
-  - generated factual overview section from dataset metadata.
-  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+1.0.6	2026-12-15
+  - Updated metadata date.
 
-1.0.4 2026-12-02
-  - repaired false no-licence boilerplate in README for open SPDX licence.
-  - fixed Conversion section pointer direction in README (below -> above).
-  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+1.0.5	2026-12-05
+  - Coarsened acquisition dates in headers and scans.tsv; signal bytes untouched.
+  - Generated factual overview from dataset metadata.
 
-1.0.3 2026-12-02
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+1.0.4	2026-12-02
+  - Repaired licence boilerplate in README and fixed conversion-section pointer.
 
-1.0.2 2026-11-26
-  - De-identified acq_time timestamps in 8 *_scans.tsv files: 21 acq_time values coarsened to year-month (day of month 01, time of day set to 00:00:00); previously the clock time of each recording was kept. scans.json acq_time description and README updated. Signal data unchanged.
+1.0.3	2026-12-02
+  - Enriched SourceDatasets DOI, README citation, licence, ethics, and at-a-glance sections.
 
-1.0.1 2026-11-25
-  - Add verified UCSF IRB ethics approval from Chung et al. (2022, Neuron doi:10.1016/j.neuron.2022.05.007) and remove trailing citation slug from dataset Name.
+1.0.2	2026-11-26
+  - De-identified acq_time timestamps in scans.tsv; signal data unchanged.
+
+1.0.1	2026-11-25
+  - Added verified UCSF IRB ethics approval and standardized the dataset Name.

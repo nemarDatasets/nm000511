@@ -1,12 +1,11 @@
 acqApLfSy=384,384,1
 appVersion=20201024
-catGTCmdline0=<CatGT -dir=/userdata/lgwilliams/neuropixels/data/NP12/to_concat -run=NP12 -g=0,1 -t=0 -prb=0 -ap -zerofillmax=0 -dest=/userdata/lgwilliams/neuropixels/data/NP12/raw/NP12_tcat_g0/NP12_tcat_g0_imec0>
+catGTCmdline0=<PATH_TO_DATA>/concat-command
 catGVals=0,1
 catNFiles=2
 catTVals=0,0
-fileCreateTime=2021-07-01T11:50:13
-fileCreateTime_original=2021-06-29T17:17:20
-fileName=/userdata/lgwilliams/neuropixels/data/NP12/raw/NP12_tcat_g0/NP12_tcat_g0_imec0/catgt_NP12_g0/NP12_g0_tcat.imec0.ap.bin
+fileCreateTime=2021-01-01T00:00:00
+fileName=<PATH_TO_DATA>/NP12_g0_tcat.imec0.ap.bin
 fileSHA1=0
 fileSizeBytes=42523203800
 fileTimeSecs=1840.7936834431089
@@ -34,7 +33,7 @@ imDatPrb_sn=19398213621
 imDatPrb_type=0
 imLEDEnable=false
 imMaxInt=512
-imRoFile=C:/Users/Insula/Desktop/SpikeGLX_imroFiles/KS_LongCol_ExtRef_APgain500_LFgain250.imro
+imRoFile=<PATH_TO_DATA>/probe.imro
 imSampRate=30000.61359223301
 imStdby=
 imTrgRising=true

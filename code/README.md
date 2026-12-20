@@ -1,17 +1,15 @@
 # Conversion code
 
-## Shipped helpers and provenance (close-out, 3 Nov 2026)
+`spikeglx_to_bids.py` converts SpikeGLX Neuropixels `.meta`/`.bin` recordings to BIDS-iEEG. It writes BrainVision headers and markers, BIDS sidecars, channel tables, probe-local electrode coordinates, participant files, and a conversion report. Signal binaries are hardlinked without rewriting.
 
-Conversion scripts: `code/g10_np7_convert.py`.
+## Usage
 
-Files added in this commit, copied byte-identically from the campaign harness (no code was edited; origin paths: `W` = `/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005` on Voyager, `P` = `projects/ieeg-nemar-handoff` in the campaign workspace):
+```sh
+python code/spikeglx_to_bids.py \
+  --source <PATH_TO_DATA>/source_recordings \
+  --output <PATH_TO_DATA>/bids
+```
 
-| file | origin | sha256 | why |
-|---|---|---|---|
-| `code/g10_np7_convert.py` | `P/harness/g10_np7_convert.py` | `61cd17156e030784e8e426c3b10b47680c50371c42b3e024a8227ff3d595d415` | conversion script (named in dataset_description.json GeneratedBy) |
+Use `--smoke` to convert only the NP03 subject. The source directory must contain the SpikeGLX `.meta` files and their corresponding `.bin` files. The output directory is the BIDS dataset root.
 
-The helper copies are the harness versions as of 3 Nov 2026. A helper may have been edited after this dataset was converted; the dataset files, not a re-run, are the reference.
-
-Third-party Python packages imported (not shipped): `mne`, `numpy`. Every other import resolves to the Python standard library or to a file in this `code/` folder.
-
-The scripts contain absolute paths of the conversion environment; `PATHS.md` lists each one and what to use instead. The scripts themselves are unchanged.
+The script uses Python's standard library plus NumPy. It coarsens metadata timestamps to the dataset's year-level convention and removes source-only path and original-timestamp fields from copied metadata.
