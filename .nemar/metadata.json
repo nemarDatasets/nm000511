@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
-  "description": "Raw intraoperative Neuropixels 1.0 recordings acquired from human cortex scheduled for resection, from 8 participants across 21 recordings at UCSF. The dataset provides simultaneous broadband action-potential (AP, ~30 kHz) and local field potential (LF, ~2.5 kHz) streams for analysis of single-unit, multi-unit and LFP activity. It is a BIDS-iEEG conversion of the original Dryad deposit accompanying Chung et al., Neuron 2022.",
-  "methods_description": "Neuropixels 1.0 NHP-short probes were inserted intraoperatively into human cortex destined for resection and recorded with SpikeGLX. The AP stream (300 Hz onboard high-pass, ~30 kHz, gain 500) and LF stream (0.5-500 Hz, ~2.5 kHz, gain 250) were saved from 384 channels using a long-column map over 7.67 mm. Ground and reference needle electrodes were placed in the scalp adjacent to the craniotomy. Recordings began before probe insertion. Original binary files were converted to BrainVision-format BIDS iEEG without altering the data.",
+  "description": "A BIDS-iEEG conversion of intraoperative Neuropixels 1.0 recordings from human cortex, collected from 8 participants across 21 recordings. Each recording has 384 probe contacts plus a sync channel, captured as action-potential-band (~30 kHz) and local-field-potential-band (~2.5 kHz) data. The dataset supports analysis of high-density single-unit activity in the human neocortex.",
+  "methods_description": "Raw SpikeGLX .bin recordings were represented unchanged as BrainVision multiplexed INT_16 files, with headers generated from the SpikeGLX .meta files. Exact calibrated sampling frequencies were retained in the sidecars. Timestamps and paths in the metadata were anonymized. Recordings were acquired intraoperatively under UCSF IRB approval with written informed consent.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -47,18 +47,13 @@
       "term": "single-unit recording"
     },
     {
-      "term": "local field potential"
-    },
-    {
       "term": "human cortex"
     },
     {
       "term": "intraoperative recording"
     },
     {
-      "term": "Action Potentials",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000200"
+      "term": "Electrophysiology"
     }
   ],
   "related_identifiers": [
@@ -113,5 +108,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7c36633ce9c5bbf1f9bf68a7382d0caea3f7fd00bd5ae9a0d4fef623b4d77337"
+  "source_hash": "0055d5f8434448b00a40638a11d8c146b5671e788c38d796e06794850d61dd47"
 }
