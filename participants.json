@@ -1,5 +1,5 @@
 {
- "source_id": {
-  "Description": "Participant identifier used in the Dryad release (NP##)"
- }
+  "participant_id": {
+    "Description": "Unique BIDS participant identifier"
+  }
 }

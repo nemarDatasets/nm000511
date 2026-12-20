@@ -1,8 +1,8 @@
 {
- "acq_time": {
-  "Description": "SpikeGLX fileCreateTime, coarsened for de-identification: day of month set to 01 and time of day set to 00:00:00 (year and month kept)"
- },
- "source_file": {
-  "Description": "SpikeGLX file stem in the Dryad release"
- }
+  "acq_time": {
+    "Description": "Acquisition timestamp removed (set to n/a) for de-identification."
+  },
+  "source_file": {
+    "Description": "SpikeGLX file stem in the Dryad release"
+  }
 }

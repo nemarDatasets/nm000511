@@ -1,3 +1,7 @@
+1.0.9	2026-12-20
+  - Removed source_id crosswalk column from participants.tsv and participants.json.
+  - Set acq_time to n/a across 8 *_scans.tsv files for de-identification consistency and documented in README and scans.json.
+
 1.0.8	2026-12-20
   - Scrubbed/coarsened retained SpikeGLX metadata timestamps and audited every sourcedata/spikeglx_meta/*.meta file.
   - Cleaned code paths and renamed code/g10_np7_convert.py to code/spikeglx_to_bids.py.

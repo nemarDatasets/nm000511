@@ -13,7 +13,7 @@ BIDS-iEEG conversion of Dryad dataset doi:10.7272/Q6ST7N3B (CC0-1.0; Chung et al
 
 SpikeGLX `.bin` files are represented as unchanged BrainVision MULTIPLEXED INT_16 `_ieeg.eeg` files, with generated `.vhdr`/`.vmrk` headers. AP recordings are approximately 30 kHz and LF recordings approximately 2.5 kHz; the BIDS sidecars retain the exact calibrated sampling frequency from each source metadata file. NP12 contains one AP recording.
 
-All retained `sourcedata/spikeglx_meta/*.meta` files were audited. `fileCreateTime` and acquisition times use the same year-level convention (`2021-01-01T00:00:00`); `fileCreateTime_original` was removed, and source command/path fields were scrubbed to neutral placeholders. The `.vhdr`, `.vmrk`, `*_scans.tsv`, `scans.json`, and `*_ieeg.json` files were checked for timestamp and path leakage. Signal data were not changed.
+All retained `sourcedata/spikeglx_meta/*.meta` files were audited. `fileCreateTime` uses the year-level placeholder (`2021-01-01T00:00:00`) in `sourcedata/spikeglx_meta/*.meta`, and `acq_time` in `*_scans.tsv` is set to `n/a`; `fileCreateTime_original` was removed, and source command/path fields were scrubbed to neutral placeholders. The `.vhdr`, `.vmrk`, `*_scans.tsv`, `scans.json`, and `*_ieeg.json` files were checked for timestamp and path leakage. Signal data were not changed.
 
 ## Directory layout
 
