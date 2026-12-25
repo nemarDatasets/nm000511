@@ -1,3 +1,7 @@
+1.0.10	2026-12-25
+  - README: removed statements about source metadata files that are no longer included, added a Source section, and described derivatives/neuralreport/ as a placeholder.
+  - EthicsApprovals now quotes the approval statement of the associated article word for word.
+
 1.0.9	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Removed source_id crosswalk column from participants.tsv and participants.json.
