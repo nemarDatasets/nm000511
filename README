@@ -1,5 +1,7 @@
 # High-density single-unit human cortical recordings using the Neuropixels probe
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 BIDS-iEEG conversion of Dryad dataset doi:10.7272/Q6ST7N3B (CC0-1.0; Chung et al., *Neuron* 2022). The dataset contains raw intraoperative Neuropixels 1.0 recordings from human cortex.
 
 ## Dataset facts
