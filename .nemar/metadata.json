@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
-  "description": "This dataset contains raw intraoperative Neuropixels 1.0 recordings of single-unit activity from human cortex in 8 participants (21 recordings, 385 channels each). It is a BIDS-iEEG conversion of the Dryad deposit accompanying Chung et al. (2022). Both action-potential band (~30 kHz) and local field potential band (~2.5 kHz) recordings are included.",
-  "methods_description": "Intraoperative recordings were acquired with Neuropixels 1.0 probes (384 contacts plus a sync channel) using SpikeGLX. The SpikeGLX .bin files were converted unchanged to BrainVision multiplexed INT_16 files with generated headers, and the exact calibrated sampling frequency was retained in the sidecars. Timestamps and source paths were scrubbed for privacy.",
+  "description": "Intraoperative Neuropixels 1.0 recordings of single-unit activity from human cortex in 8 participants (21 recordings), converted to BIDS-iEEG from the original Dryad deposit. Each recording has 385 channels (384 probe contacts plus a sync channel), with action-potential band data at about 30 kHz and local field potential band data at about 2.5 kHz. The dataset demonstrates the feasibility of high-density single-unit recording in the human brain.",
+  "methods_description": "Neuropixels 1.0 probes were used for intraoperative recordings from human cortex under a UCSF IRB-approved protocol with written informed consent. SpikeGLX .bin files were kept unchanged as BrainVision MULTIPLEXED INT_16 files with generated .vhdr/.vmrk headers. Sidecars retain the exact calibrated sampling frequency from each SpikeGLX .meta file.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -94,19 +94,18 @@
     "ieeg"
   ],
   "sizes": [
-    "264 GB (43 files)"
+    "264 GB (22 files)"
   ],
   "formats": [
     ".eeg",
     ".html",
     ".json",
     ".md",
-    ".meta",
     ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d396d0555cf9ff3abcd41371618ad330a14c82fe3071554b96736d8edb00e613"
+  "source_hash": "f1a36683cea492faac5f2f683dfc2647abdd82d7d51c299d9e19711297a0df98"
 }
