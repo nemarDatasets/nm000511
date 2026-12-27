@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
-  "description": "Intraoperative recordings of single-unit activity from human cerebral cortex made with Neuropixels 1.0 probes, converted to BIDS-iEEG format. The dataset contains 21 recordings from 8 participants, each with 384 probe contacts plus a sync channel, captured in both AP (~30 kHz) and LF (~2.5 kHz) bands. It is a BIDS conversion of the Dryad deposit accompanying Chung et al. (2022).",
-  "methods_description": "Raw SpikeGLX .bin files from intraoperative Neuropixels 1.0 recordings are represented unchanged as BrainVision multiplexed INT_16 files, with headers generated from the original .meta files. Sidecars retain the exact calibrated sampling frequency of each recording. Participants gave written informed consent under UCSF IRB approval.",
+  "description": "Intraoperative Neuropixels 1.0 recordings of single-unit activity from human cortex, converted to BIDS-iEEG from the original Dryad deposit. The dataset includes 21 recordings from 8 participants, each with 384 probe contacts plus a sync channel. Recordings are provided as action-potential (about 30 kHz) and local-field-potential (about 2.5 kHz) streams.",
+  "methods_description": "Intraoperative recordings were made with Neuropixels 1.0 probes in human cortex, using SpikeGLX. The SpikeGLX .bin files were kept unchanged and represented as BrainVision INT_16 multiplexed data, with headers generated from the .meta files. Exact calibrated sampling frequencies were retained in the sidecars. Participants gave written informed consent and the protocol was approved by the UCSF IRB.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,9 +53,7 @@
       "term": "intraoperative recording"
     },
     {
-      "term": "Electrophysiology",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004594"
+      "term": "local field potential"
     }
   ],
   "related_identifiers": [
@@ -109,5 +107,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "1283491ac61d7b0573af5424d4c11a5bc0c10e727e91c215d166a0ed28333c12"
+  "source_hash": "5957b83dfddb88df11dee8cef3a5d2dc94014a10ed1dc5a3cac04fea8822a881"
 }
