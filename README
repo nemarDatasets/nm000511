@@ -38,7 +38,7 @@ derivatives/neuralreport/
 sub-NP03/ ... sub-NP15/
 ```
 
-Each subject directory contains BIDS iEEG files and a subject-level `*_scans.tsv`. `derivatives/neuralreport/` holds a placeholder page only; it contains no signal-quality results.
+Each subject directory contains BIDS iEEG files and a subject-level `*_scans.tsv`. `derivatives/neuralreport/` holds an automated quality report on all 21 recordings (duration, sampling rates, channel counts, empty recordings).
 
 ## Ethics
 

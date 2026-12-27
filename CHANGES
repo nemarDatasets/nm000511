@@ -1,4 +1,5 @@
 1.0.10	2026-12-25
+  - derivatives/neuralreport/ now holds a quality report on all 21 recordings; README corrected (2026-12-27).
   - README: removed statements about source metadata files that are no longer included, added a Source section, and described derivatives/neuralreport/ as a placeholder.
   - EthicsApprovals now quotes the approval statement of the associated article word for word.
 
