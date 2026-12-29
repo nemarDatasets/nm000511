@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-density single-unit human cortical recordings using the Neuropixels probe",
-  "description": "Intraoperative Neuropixels 1.0 recordings of single-unit activity from human cortex, converted to BIDS-iEEG from the original Dryad deposit. The dataset includes 21 recordings from 8 participants, each with 384 probe contacts plus a sync channel. Recordings are provided as action-potential (about 30 kHz) and local-field-potential (about 2.5 kHz) streams.",
-  "methods_description": "Intraoperative recordings were made with Neuropixels 1.0 probes in human cortex, using SpikeGLX. The SpikeGLX .bin files were kept unchanged and represented as BrainVision INT_16 multiplexed data, with headers generated from the .meta files. Exact calibrated sampling frequencies were retained in the sidecars. Participants gave written informed consent and the protocol was approved by the UCSF IRB.",
+  "description": "Intraoperative Neuropixels 1.0 recordings of single-unit activity from human cortex, converted to BIDS-iEEG from the original Dryad deposit. It includes 21 recordings from 8 participants, each with 384 probe contacts plus a sync channel. Action-potential band (~30 kHz) and local field potential band (~2.5 kHz) data are provided.",
+  "methods_description": "Intraoperative recordings were acquired with Neuropixels 1.0 probes using SpikeGLX. The SpikeGLX .bin files were converted without changing the signal data into BrainVision multiplexed INT_16 files with generated headers. The sidecars retain the exact calibrated sampling frequency from each source metadata file.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,7 +53,7 @@
       "term": "intraoperative recording"
     },
     {
-      "term": "local field potential"
+      "term": "local field potentials"
     }
   ],
   "related_identifiers": [
@@ -107,5 +107,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5957b83dfddb88df11dee8cef3a5d2dc94014a10ed1dc5a3cac04fea8822a881"
+  "source_hash": "a2e9f07599258df53d5d5c0e4f26a4b9af68b2e71d693f770ceaef4daf2e0fa5"
 }
